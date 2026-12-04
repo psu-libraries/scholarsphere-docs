@@ -1,6 +1,16 @@
 # ScholarSphere Documentation Site
 
-the `gh-pages` branch of this repository is published as https://docs.scholarsphere.psu.edu
+## Dependencies
+
+This project requires Python and SASS. Installation instructions:
+
+- [Python](https://formulae.brew.sh/formula/python@3.14)
+- [SASS](https://github.com/sass/homebrew-sass/blob/master/README.md)
+  - ```bash
+    brew tap dart-lang/dart
+    brew trust dart-lang/dart
+    brew install sass/sass/sass
+    ```
 
 ## Set Up
 
@@ -41,3 +51,6 @@ From within the Python Virtual Environment:
 ```bash
 mkdocs serve
 ```
+
+>[!important]
+> The `mkdocs serve` command will **not** live update your styles. If you are modifying the stylesheet, you should use the `bin/serve-styles` command instead. This command will build the stylesheet and start the live server. Any changes to the stylesheet will require you to stop the live server and run `bin/serve-styles` again. Changing styles will require [SASS](https://sass-lang.com/install/) CLI to be installed on your machine.
