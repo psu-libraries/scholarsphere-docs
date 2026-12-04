@@ -32,9 +32,14 @@ jobs:
           python-version: '3.14'
           cache: 'pip'
       
-      - run: pip install -r requirements.txt
+      - name: Install Python Dependencies
+        run: pip install -r requirements.txt
 
-      - run: mkdocs build
+      - name: Grant permission for build script
+        run: chmod +x bin/build
+
+      - name: Build Stylesheets & MkDocs
+        run: bin/build
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
