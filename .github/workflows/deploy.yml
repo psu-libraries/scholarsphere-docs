@@ -41,9 +41,6 @@ jobs:
       - name: Install SASS
         run: npm install -g sass
 
-      - name: Grant permission for build script
-        run: chmod +x bin/build
-
       - name: Build Stylesheets & MkDocs
         run: ./bin/build
 
