@@ -61,17 +61,30 @@ body {
           }
         }
 
-        // TODO come back to this
         .wy-menu-vertical {
-          a {
-            color: $gray-85;
-            
-            &:visited {
-              color: $gray-85;
+          .toctree-l1 {
+            &.current {
+              $dropdown-url-color: #404040;
+
+              a {
+                color: $dropdown-url-color;
+                
+                &:visited {
+                  color: $dropdown-url-color;
+                }
+              }
             }
 
-            &:active {
-              background-color: $url-blue;
+            a {
+              color: $gray-85;
+              
+              &:visited {
+                color: $gray-85;
+              }
+  
+              &:active {
+                background-color: $url-blue;
+              }
             }
           }
         }

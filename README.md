@@ -53,3 +53,11 @@ bin/serve
 ```
 
 This will set SASS to watch for changes, and will start the mkdocs live server.
+
+### Build
+
+Building the project is a great way to share it with product owners, since it does not need to run on a web server.
+
+```bash
+bin/build
+```
