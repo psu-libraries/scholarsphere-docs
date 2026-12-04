@@ -2,6 +2,8 @@
 
 # Allows both commands to run at the same time, and when exited with CTRL + C (or CMD + C) both
 # processes will be killed
+
+mkdir theme_overrides/css
 sass --watch styles.scss:theme_overrides/css/theme_extra.css &
 mkdocs serve &&
 kill $!
