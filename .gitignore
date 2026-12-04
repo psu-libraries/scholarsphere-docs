@@ -2,6 +2,6 @@ site/**
 
 .venv
 
-*.css
-*.css.map
+# SASS Files
+*.css*
 .sass-cache
