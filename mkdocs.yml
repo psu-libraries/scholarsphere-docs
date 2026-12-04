@@ -1,4 +1,4 @@
-site_name: Scholarsphere Documentation
+site_name: Documentation
 theme:
   name: readthedocs
   custom_dir: theme_overrides/
@@ -12,3 +12,5 @@ nav:
     - 'Writing a README':  'guides/writing-readme.md'
     - 'Collections of Student Work': 'guides/collections.md'
   - 'FAQ': faq.md
+watch:
+  - theme_overrides

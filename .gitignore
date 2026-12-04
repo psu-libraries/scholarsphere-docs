@@ -1,2 +1,7 @@
 site/**
+
 .venv
+
+# SASS Files
+*.css*
+.sass-cache

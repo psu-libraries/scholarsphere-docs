@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Roboto+Slab&display=swap');
+
+$url-blue: #095498;
+$mid-blue: #1e407c;
+$dark-blue: #001e44;
+$gray-300: #dbdbdb;
+$gray-800: #4e4e4e;
+$gray-85: #d9d9d9;
+
+$topbar-height: 56px;
+
+$header-font-family: "Roboto Slab", "Rockwell", serif;
+
+@mixin fix-code-preview-spacing {
+  overflow-x: auto;
+  white-space: pre-wrap;
+  white-space: -moz-pre-wrap;
+  white-space: -pre-wrap;
+  white-space: -o-pre-wrap;
+  word-wrap: break-word;
+}
+
+body {
+  color: $gray-800;
+  font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif;
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: $header-font-family;
+    scroll-margin-top: $topbar-height;
+  }
+
+  legend {
+    font-family: $header-font-family;
+  }
+  
+  .wy-grid-for-nav {
+    .wy-nav-side {
+      top: $topbar-height;
+
+      .wy-side-scroll {
+        .wy-side-nav-search {
+          background-color: $mid-blue;
+
+          a {
+            color: white;
+
+            &:hover {
+              text-decoration: none;
+            }
+          }
+        }
+
+        .wy-menu-vertical {
+          .toctree-l1 {
+            &.current {
+              $dropdown-url-color: #404040;
+
+              a {
+                color: $dropdown-url-color;
+                
+                &:visited {
+                  color: $dropdown-url-color;
+                }
+              }
+            }
+
+            a {
+              color: $gray-85;
+              
+              &:visited {
+                color: $gray-85;
+              }
+  
+              &:active {
+                background-color: $url-blue;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .wy-nav-content-wrap {
+      background-color: white;
+      min-height: auto;
+
+      .wy-nav-top {
+        margin-top: $topbar-height;
+        background-color: $mid-blue;
+
+        a {
+          color: white;
+        }
+      }
+
+      .wy-nav-content {
+        background-color: white;
+        margin-top: $topbar-height;
+
+        a {
+          font-weight: 600;
+          color: $url-blue;
+
+          &:visited {
+            color: $url-blue;
+          }
+
+          &:hover, &:focus {
+            color: $mid-blue;
+            text-decoration: underline;
+          }
+        } 
+      }
+
+      @media (max-width: 768px) {
+        .wy-nav-content {
+          margin-top: 0;
+        }
+      }
+    }
+  }
+  
+  /* Custom Header */
+  .topbar {
+    padding: 0.5rem 1rem;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    position: fixed;
+    z-index: 999;
+    width: 100%;
+    background-color: $dark-blue;
+
+    .navbar-item {
+      $border-style: white 0.5px solid;
+      $padding: 1rem;
+      $height: 40px;
+
+      height: $height;
+
+      img {
+        height: $height;
+      }
+
+      &:first-child {
+        border-right: $border-style;
+        padding-right: $padding;
+      }
+
+      &:not(:first-child) {
+        border-left: $border-style;
+        padding-left: $padding;
+        padding-right: $padding;
+
+        &:not(:last-child) {
+          border-right: $border-style;
+        }
+      }
+    }
+    
+    .navbar-brand {
+      font-size: 1.5rem;
+      padding-top: .125rem;
+      padding-bottom: .125rem;
+      line-height: 1.5;
+      font-family: $header-font-family;
+      color: white;
+
+      &:hover {
+        text-decoration: none;
+      }
+
+      &::after {
+        content: "";
+        width: 1px;
+        height: 100%;
+        position: absolute;
+        background: $gray-300;
+        right: -1.25rem;
+      }
+    }
+  }
+
+  code {
+    @include fix-code-preview-spacing();
+  }
+
+  .rst-content {
+    .toctree-wrapper {
+      p {
+        &.caption {
+          font-family: $header-font-family;
+        }
+      }
+    }
+
+    tt {
+      @include fix-code-preview-spacing();
+    }
+
+    code {
+      @include fix-code-preview-spacing();
+    }
+  }
+}
