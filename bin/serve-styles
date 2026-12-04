@@ -1,4 +1,0 @@
-#!/bin/bash
-
-sass theme_overrides/css/theme_extra.scss theme_overrides/css/theme_extra.css
-mkdocs serve

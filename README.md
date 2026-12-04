@@ -49,8 +49,7 @@ https://www.mkdocs.org/
 From within the Python Virtual Environment:
 
 ```bash
-mkdocs serve
+bin/serve
 ```
 
->[!important]
-> The `mkdocs serve` command will **not** live update your styles. If you are modifying the stylesheet, you should use the `bin/serve-styles` command instead. This command will build the stylesheet and start the live server. Any changes to the stylesheet will require you to stop the live server and run `bin/serve-styles` again. Changing styles will require [SASS](https://sass-lang.com/install/) CLI to be installed on your machine.
+This will set SASS to watch for changes, and will start the mkdocs live server.
