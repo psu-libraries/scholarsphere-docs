@@ -32,17 +32,6 @@ body {
   legend {
     font-family: $header-font-family;
   }
-
-  a {
-    &:visited {
-      color: $url-blue;
-    }
-
-    &:hover {
-      color: $mid-blue;
-      text-decoration: underline;
-    }
-  }  
   
   .wy-grid-for-nav {
     .wy-nav-side {
@@ -110,7 +99,17 @@ body {
 
         a {
           font-weight: 600;
-        }
+          color: $url-blue;
+
+          &:visited {
+            color: $url-blue;
+          }
+
+          &:hover, &:focus {
+            color: $mid-blue;
+            text-decoration: underline;
+          }
+        } 
       }
 
       @media (max-width: 768px) {
