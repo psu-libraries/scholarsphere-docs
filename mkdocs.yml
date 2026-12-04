@@ -1,4 +1,4 @@
-site_name: Scholarsphere Documentation
+site_name: Documentation
 theme:
   name: readthedocs
   custom_dir: theme_overrides/
