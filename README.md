@@ -1,6 +1,16 @@
 # ScholarSphere Documentation Site
 
-the `gh-pages` branch of this repository is published as https://docs.scholarsphere.psu.edu
+## Dependencies
+
+This project requires Python and SASS. Installation instructions:
+
+- [Python](https://formulae.brew.sh/formula/python@3.14)
+- [SASS](https://github.com/sass/homebrew-sass/blob/master/README.md)
+  - ```bash
+    brew tap dart-lang/dart
+    brew trust dart-lang/dart
+    brew install sass/sass/sass
+    ```
 
 ## Set Up
 
@@ -39,5 +49,15 @@ https://www.mkdocs.org/
 From within the Python Virtual Environment:
 
 ```bash
-mkdocs serve
+bin/serve
+```
+
+This will set SASS to watch for changes, and will start the mkdocs live server.
+
+### Build
+
+Building the project is a great way to share it with product owners, since it does not need to run on a web server.
+
+```bash
+bin/build
 ```
