@@ -41,6 +41,9 @@ jobs:
       - name: Install SASS
         run: npm install -g sass
 
+      - name: Run SASS
+        run: sass --help
+
       - name: Build Stylesheets & MkDocs
         run: ./bin/build
 
