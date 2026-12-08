@@ -3,14 +3,38 @@ theme:
   name: readthedocs
   custom_dir: theme_overrides/
 nav:
-  - 'Guides for new Submissions':
-    - 'Work Deposit Overview': 'guides/deposit-overview.md'
-    # - 'Journal Article Postprints': 'guides/journal-article.md'
-    - 'Depositing Data & Code': 'guides/dataset.md'
-  - 'Additional Topics':
-    - 'Choosing a License':  'guides/licenses.md'
-    - 'Writing a README':  'guides/writing-readme.md'
-    - 'Collections of Student Work': 'guides/collections.md'
-  - 'FAQ': faq.md
+  - 'Quick Start Guide': 'quick-start.md'
+  - About:
+    - 'About ScholarSphere': 'about/about-scholarsphere.md'
+    - 'Who Can Use Scholarsphere?': 'about/who-can-use.md'
+  - Guides for New Submissions:
+    - 'Before You Deposit': 'guides/before-you-deposit.md'
+    - 'Prepare Files and Documentation': 'guides/'
+    - 'Create New Work': 'guides/create-new-work'
+    - 'Metadata': 'guides/metadata.md'
+    - 'Curation Services': 'guides/curation-services.md'
+    - 'Accessibility Remediation': 'guides/accessibility-remediation.md'
+    - 'Choosing a License': 'guides/choosing-license.md'
+    - 'Writing a README': 'guides/writing-readme.md'
+    - 'Collections': 'guides/collections.md'
+    - 'Find, Access, Cite, and Reuse Works': 'guides/find-access-cite-reuse-works.md'
+    - 'Versions, Corrections, Withdrawal, and Deletion': 'guides/versions-corrections-withdrawal-deletion.md'
+    - 'Create a DOI': 'guides/create-doi.md'
+  - 'Glossary':
+    - 'General Glossary': 'glossary/general.md'
+    - 'Work Type Glossary': 'glossary/work-type.md'
+  - Extra:
+    - 'Get Help': 'extra/get-help.md'
+    - 'AI Disclosures': 'extra/ai-disclosures.md'
+
+  # - 'Guides for new Submissions':
+  #   - 'Work Deposit Overview': 'guides/deposit-overview.md'
+  #   # - 'Journal Article Postprints': 'guides/journal-article.md'
+  #   - 'Depositing Data & Code': 'guides/dataset.md'
+  # - 'Additional Topics':
+  #   - 'Choosing a License':  'guides/licenses.md'
+  #   - 'Writing a README':  'guides/writing-readme.md'
+  #   - 'Collections of Student Work': 'guides/collections.md'
+  # - 'FAQ': faq.md
 watch:
   - theme_overrides

@@ -1,5 +1,5 @@
 
-## About ScholarSphere
+# About ScholarSphere
 
 ScholarSphere is an institutional repository managed by Penn State University Libraries. Anyone with a Penn State Access ID can deposit materials relating to the University’s teaching, learning, and research mission to ScholarSphere. All types of scholarly materials, including publications, instructional materials, creative works, and research data are accepted.
 
