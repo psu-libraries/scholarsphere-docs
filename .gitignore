@@ -1,7 +1,12 @@
+# Build
 site/**
 
+# Python
 .venv
 
 # SASS Files
 *.css*
 .sass-cache
+
+# Extra
+.DS_Store
