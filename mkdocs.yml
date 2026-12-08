@@ -3,10 +3,9 @@ theme:
   name: readthedocs
   custom_dir: theme_overrides/
 nav:
-  - 'Quick Start Guide': 'quick-start.md'
-  - About:
-    - 'About ScholarSphere': 'about/about-scholarsphere.md'
-    - 'Who Can Use Scholarsphere?': 'about/who-can-use.md'
+  - Getting Started:
+    - 'Quick Start Guide': 'quick-start.md'
+    - 'Who Can Use ScholarSphere?': 'about/who-can-use.md'
   - Guides for New Submissions:
     - 'Before You Deposit': 'guides/before-you-deposit.md'
     - 'Prepare Files and Documentation': 'guides/'
