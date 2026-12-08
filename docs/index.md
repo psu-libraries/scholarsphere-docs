@@ -1,8 +1,7 @@
-
 # About ScholarSphere
 
-ScholarSphere is an institutional repository managed by Penn State University Libraries. Anyone with a Penn State Access ID can deposit materials relating to the University’s teaching, learning, and research mission to ScholarSphere. All types of scholarly materials, including publications, instructional materials, creative works, and research data are accepted.
+ScholarSphere is an institutional repository managed by Penn State University Libraries. Anyone with a current Penn State affiliation and a Penn State Access ID can deposit materials to ScholarSphere that are related to the Penn State’s teaching, learning, and research mission. All types of scholarly materials, including publications, instructional materials, creative works, research data, and code are accepted. Works deposited to ScholarSphere are reviewed by curators for reusability and accessibility.
 
-ScholarSphere supports Penn State’s commitment to open access and open science. Researchers at Penn State can use ScholarSphere to satisfy open access and data availability requirements (e.g., F.A.I.R) from funding agencies and publishers.
+ScholarSphere supports Penn State’s commitment to open access and open scholarship. Researchers at Penn State can use ScholarSphere to satisfy open access and data sharing and availability requirements from funding agencies and publishers.
 
-Penn State's open access policy (AC02: Open Access to Scholarly Articles) requires that university researchers provide the post-print version of their published scholarly articles to the University Libraries to be made available to the public (unless the authors have obtained a waiver). Depositing in ScholarSphere satisfies this requirement. 
+Penn State's open access policy (AC02: Open Access to Scholarly Articles) requires university researchers to provide the post-print version of their published scholarly articles to the University Libraries to be made available to the public (unless the authors have obtained a waiver). Depositing in ScholarSphere satisfies this requirement. 
