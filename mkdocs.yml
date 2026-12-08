@@ -4,7 +4,7 @@ theme:
   custom_dir: theme_overrides/
 nav:
   - Getting Started:
-    - 'Quick Start Guide': 'quick-start.md'
+    # - 'Quick Start Guide': 'quick-start.md'
     - 'Who Can Use ScholarSphere?': 'about/who-can-use.md'
   - Guides for New Submissions:
     - 'Before You Deposit': 'guides/before-you-deposit.md'
@@ -25,15 +25,5 @@ nav:
   - Extra:
     - 'Get Help': 'extra/get-help.md'
     - 'AI Disclosures': 'extra/ai-disclosures.md'
-
-  # - 'Guides for new Submissions':
-  #   - 'Work Deposit Overview': 'guides/deposit-overview.md'
-  #   # - 'Journal Article Postprints': 'guides/journal-article.md'
-  #   - 'Depositing Data & Code': 'guides/dataset.md'
-  # - 'Additional Topics':
-  #   - 'Choosing a License':  'guides/licenses.md'
-  #   - 'Writing a README':  'guides/writing-readme.md'
-  #   - 'Collections of Student Work': 'guides/collections.md'
-  # - 'FAQ': faq.md
 watch:
   - theme_overrides
