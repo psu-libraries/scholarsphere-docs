@@ -203,7 +203,9 @@ body {
     }
 
     li {
-      margin-bottom: 0.5rem;
+      &:not(:last-child) {
+        margin-bottom: 0.5rem;
+      }
     }
   }
 }
