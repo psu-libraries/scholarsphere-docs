@@ -10,3 +10,4 @@ site/**
 
 # Extra
 .DS_Store
+*.zip
