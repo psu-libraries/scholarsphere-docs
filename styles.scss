@@ -201,5 +201,9 @@ body {
     code {
       @include fix-code-preview-spacing();
     }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
   }
 }

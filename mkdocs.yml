@@ -8,8 +8,8 @@ nav:
     - 'Who Can Use ScholarSphere?': 'about/who-can-use.md'
   - Guides for New Submissions:
     - 'Before You Deposit': 'guides/before-you-deposit.md'
-    - 'Prepare Files and Documentation': 'guides/'
-    - 'Create New Work': 'guides/create-new-work'
+    - 'Prepare Files and Documentation': 'guides/prepare-files-and-documentation.md'
+    - 'Create New Work': 'guides/create-new-work.md'
     - 'Metadata': 'guides/metadata.md'
     - 'Curation Services': 'guides/curation-services.md'
     - 'Accessibility Remediation': 'guides/accessibility-remediation.md'
