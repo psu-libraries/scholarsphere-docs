@@ -12,7 +12,7 @@ Please refer to [ScholarSphere's Content & Deposit Policy](https://scholarsphe
 
 Before beginning the deposit process, you will need to prepare your materials and choose a license for the submission. 
 
-## Quick Readiness Checklist
+## Deposit Checklist
 
 - Confirm the work meets ScholarSphere’s current deposit criteria.
 
