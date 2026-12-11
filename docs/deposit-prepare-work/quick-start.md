@@ -1,13 +1,11 @@
 # Quick Start Guide
 
-- **I want to make a deposit in ScholarSphere**: Start with [*Before You Deposit*](guides/before-you-deposit.md), then follow with [*Create and Publish a Work*](guides/create-new-work.md).
+- **I want to make a deposit in ScholarSphere**: Start with [*Before You Deposit*](before-you-deposit.md), then follow with [*Create New Work*](create-new-work.md).
 
-- **I want to deposit a journal article**: Read [*Deposit a Journal Article*]() and confirm your publisher rights first.
+- **I want to share research data or code**: Read [*Before You Deposit*](before-you-deposit.md), [Prepare Files and Documentation](prepare-files-and-documentation.md), [*Write a README*](writing-readme.md), and [Create New Work](create-new-work.md) before starting.
 
-- **I want to share research data or code**: Read [*Prepare Data and Code*]() and [*Write a README*]() before starting.
+- **I want to find or reuse a work**: Go to [*Find, Access, Cite, and Reuse Works*](../manage-share-works/find-access-cite-reuse-works.md).
 
-- **I want to find or reuse a work**: Go to [*Find, Access, Cite, and Reuse Works*](guides/find-access-cite-reuse-works.md).
+- **I need to change or remove a published work**: See [*Versions, Corrections, Withdrawal, and Deletion*](../manage-share-works//versions-corrections-withdrawal-deletion.md).
 
-- **I need to change or remove a published work**: See [*Versions, Corrections, Withdrawal, and Deletion*](guides/versions-corrections-withdrawal-deletion.md).
-
-- **I need assistance**: Use the ScholarSphere contact form linked in [*Get Help*](extra/get-help.md).
+- **I need assistance**: See [*Contact Us*](../reference-support/contact.md).

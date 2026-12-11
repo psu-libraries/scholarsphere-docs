@@ -32,3 +32,5 @@ watch:
   - theme_overrides
 markdown_extensions:
   - attr_list
+plugins:
+  - search
