@@ -1,4 +1,4 @@
-# Work Type Glossary
+# Choosing a Work Type
 
 Use this glossary to choose the work type that best describes the item you are depositing. Choose the type of the work itself—not simply the format of the file. For example, a PDF can be an article, report, book chapter, or other work type depending on its content and purpose. 
 

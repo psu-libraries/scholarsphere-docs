@@ -3,27 +3,32 @@ theme:
   name: readthedocs
   custom_dir: theme_overrides/
 nav:
-  - Getting Started:
-    # - 'Quick Start Guide': 'quick-start.md'
+  - About ScholarSphere:
+    - 'About ScholarSphere': 'about/about-scholarsphere.md'
     - 'Who Can Use ScholarSphere?': 'about/who-can-use.md'
-  - Guides for New Submissions:
-    - 'Before You Deposit': 'guides/before-you-deposit.md'
-    - 'Prepare Files and Documentation': 'guides/prepare-files-and-documentation.md'
-    - 'Create New Work': 'guides/create-new-work.md'
-    - 'Metadata': 'guides/metadata.md'
-    - 'Curation Services': 'guides/curation-services.md'
-    - 'Accessibility Remediation': 'guides/accessibility-remediation.md'
-    - 'Choosing a License': 'guides/choosing-license.md'
-    - 'Writing a README': 'guides/writing-readme.md'
-    - 'Collections': 'guides/collections.md'
-    - 'Find, Access, Cite, and Reuse Works': 'guides/find-access-cite-reuse-works.md'
-    - 'Versions, Corrections, Withdrawal, and Deletion': 'guides/versions-corrections-withdrawal-deletion.md'
-    - 'Create a DOI': 'guides/create-doi.md'
-  - 'Glossary':
-    - 'General Glossary': 'glossary/general.md'
-    - 'Work Type Glossary': 'glossary/work-type.md'
-  - Extra:
-    - 'Get Help': 'extra/get-help.md'
-    - 'AI Disclosures': 'extra/ai-disclosures.md'
+  - Deposit and Prepare Your Work:
+    - 'Quick Start Guide': 'deposit-prepare-work/quick-start.md'
+    - 'Guides for New Submissions': 'deposit-prepare-work/guides-for-new-submissions.md'
+    - 'Before You Deposit': 'deposit-prepare-work/before-you-deposit.md'
+    - 'Prepare Files and Documentation': 'deposit-prepare-work/prepare-files-and-documentation.md'
+    - 'Create New Work': 'deposit-prepare-work/create-new-work.md'
+    - 'Metadata': 'deposit-prepare-work/metadata.md'
+    - 'Curation Services': 'deposit-prepare-work/curation-services.md'
+    - 'Accessibility Remediation': 'deposit-prepare-work/accessibility-remediation.md'
+    - 'Choosing a License': 'deposit-prepare-work/choosing-license.md'
+    - 'Writing a README': 'deposit-prepare-work/writing-readme.md'
+  - Manage and Share Works:
+    - 'Collections': 'manage-share-works/collections.md'
+    - 'Find, Access, Cite, and Reuse Works': 'manage-share-works/find-access-cite-reuse-works.md'
+    - 'Versions, Corrections, Withdrawal, and Deletion': 'manage-share-works/versions-corrections-withdrawal-deletion.md'
+    - 'Create a DOI': 'manage-share-works/create-doi.md'
+  - Reference and Support:
+    - 'AI Disclosures': 'reference-support/ai-disclosures.md'
+    - 'Key Terms': 'reference-support/key-terms.md'
+    - 'Choosing a Work Type': 'reference-support/work-type.md'
+    - 'FAQs': 'reference-support/faqs.md'
+    - 'Get Help': 'reference-support/contact.md'
 watch:
   - theme_overrides
+markdown_extensions:
+  - attr_list

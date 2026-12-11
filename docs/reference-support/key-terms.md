@@ -1,4 +1,4 @@
-# General Glossary
+# Key Terms
 
 - **Access**: The Work setting that determines who can access a work’s files, i.e., Public or Penn State-only. 
 
