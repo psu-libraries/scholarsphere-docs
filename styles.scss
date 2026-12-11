@@ -34,6 +34,12 @@ body {
   }
   
   .wy-grid-for-nav {
+    .top-spacer {
+      height: $topbar-height;
+    }
+
+    position: relative;
+
     .wy-nav-side {
       top: $topbar-height;
 
@@ -86,6 +92,11 @@ body {
 
       .wy-nav-top {
         margin-top: $topbar-height;
+
+        &.mobile-nav-top {
+          margin-top: 0px;
+        }
+
         background-color: $mid-blue;
 
         a {
@@ -95,7 +106,6 @@ body {
 
       .wy-nav-content {
         background-color: white;
-        margin-top: $topbar-height;
 
         a {
           font-weight: 600;
