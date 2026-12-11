@@ -23,6 +23,10 @@ $header-font-family: "Roboto Slab", "Rockwell", serif;
 body {
   color: $gray-800;
   font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif;
+
+  &.wy-body-for-nav {
+    background-color: #ffffff;
+  }
   
   h1, h2, h3, h4, h5, h6 {
     font-family: $header-font-family;
