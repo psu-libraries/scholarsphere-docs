@@ -8,7 +8,7 @@ This section has two required fields: the Work Title and the Work type.
 
 - **Work Title**: The work title as it should appear in search results and citations.
 
-- **Work Type**: Choose the closest available category (for example, Article or Dataset). See [Work Type Glossary](../glossary/work-type.md) for more information. The selected type may change the form fields. The work type selected will determine the fields displayed in the remaining sections.  It is important to select the most accurate work type for your deposit as these fields are tailored to enhance the findability, accessibility, interoperability, and reusability of your deposit.
+- **Work Type**: Choose the closest available category (for example, Article or Dataset). See [Work Type Glossary](../reference-support/work-type.md) for more information. The selected type may change the form fields. The work type selected will determine the fields displayed in the remaining sections.  It is important to select the most accurate work type for your deposit as these fields are tailored to enhance the findability, accessibility, interoperability, and reusability of your deposit.
 
 If you are depositing a dataset that involves human subjects, select the box to indicate that. Deposits to ScholarSphere containing human subjects data will be saved as a draft and submitted for review by a curator before they can be published. See “Request Curation” in Section 5: Review and Publish for more information.
 
