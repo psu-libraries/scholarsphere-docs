@@ -10,7 +10,7 @@ We recommend taking the following steps to prepare your work for deposit in Scho
 
 - **Prepare compressed archive**: If your dataset consists of multiple files (i.e., more than you would want to individually download) or if it is organized in a hierarchy that should be preserved, we recommend combining the files/folders in a compressed archive (e.g., .zip, or .tar.gz).
 
-- **How large is your deposit?** Deposits larger than *100 GB* require approval from repository managers. Please use the [ScholarSphere contact form](https://scholarsphere.psu.edu/contact) or [book a Zoom consultation](https://bookings.cloud.microsoft/book/ResearchDataStewardshipServices@PennStateOffice365.onmicrosoft.com/?ismsaljsauthenabled) with us if you think your files might collectively exceed 100 GB.
+- **How large is your deposit?** Deposits larger than 100 GB require approval from repository managers. Please use the [ScholarSphere contact form](https://scholarsphere.psu.edu/contact) or [book a Zoom consultation](https://bookings.cloud.microsoft/book/ResearchDataStewardshipServices@PennStateOffice365.onmicrosoft.com/?ismsaljsauthenabled) with us if you think your files might collectively exceed 100 GB.
 
 - **Document your work with a README file**: It’s important to document your dataset so that others can understand it and use it correctly. A README file is required with all data, software, and code submissions. Please refer to our guide on [writing READMEs](writing-readme.md).
 

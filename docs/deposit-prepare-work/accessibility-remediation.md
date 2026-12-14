@@ -2,7 +2,7 @@
 
 Deposits are reviewed for accessibility and files are remediated if necessary. Remediation of most PDFs happens via the following process:
 
-**When your PDF is downloaded for the first time, an accessible version will be created to meet ADA Title II requirements.**
+When your PDF is downloaded for the first time, an accessible version will be created to meet ADA Title II requirements.
 
 - Your file will be temporarily processed by Adobe to generate an accessible format.
 

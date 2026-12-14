@@ -2,7 +2,7 @@
 
 ## ScholarSphere's Use of AI
 
-**The ScholarSphere team makes use of generative artificial intelligence (genAI) and large language models (LLMs) to assist with text editing, such as within emails and this help documentation. Our workflows also make use of tools that implement AI-generated alt-text. Any content produced with the assistance of genAI or LLMs is reviewed and approved by a human to verify its accuracy and alignment with current policies and procedures before it is published.**
+The ScholarSphere team makes use of generative artificial intelligence (genAI) to assist with text editing, such as within emails and this help documentation. Our workflows also make use of [AI-assisted tools that that improve the accessibility of PDF files](https://libraries.psu.edu/about/accessibility/pdf-remediation-tool-information). Any content produced with the assistance of genAI is reviewed and approved by a human to verify its accuracy and alignment with current policies and procedures before it is published.
 
 ## AI's Use of ScholarSphere
 

@@ -8,7 +8,7 @@ A collection brings related works together so they can be ordered, described, an
 
 1. Add a clear title and description; add useful dates, keywords, and creators where available.
 
-1. Use the Collection’s Works area to find and add related works. Note: The collection creator must be an editor on a work to add it.
+1. Use the Collection’s Works area to find and add related works. **Note:** The collection creator must be an editor on a work to add it.
 
 ## Create New Collection
 
@@ -44,4 +44,4 @@ Researchers often want to use ScholarSphere to showcase projects. ScholarSphere 
 
 ## Collections: Student Work
 
-Librarians and instructors often want to use ScholarSphere to share student work from classes or events. ScholarSphere Collections are well-suited to this purpose as they allow related works to be ordered, contextualized, and presented together. See [ITwo Approaches: Self-Deposit or Proxy DepositI](collections.md/#two-approaches-self-deposit-or-proxy-deposit) for instructions and recommendations for creating collections of student work in ScholarSphere .
+Librarians and instructors often want to use ScholarSphere to share student work from classes or events. ScholarSphere Collections are well-suited to this purpose as they allow related works to be ordered, contextualized, and presented together. See [Two Approaches: Self-Deposit or Proxy Deposit](collections.md/#two-approaches-self-deposit-or-proxy-deposit) for instructions and recommendations for creating collections of student work in ScholarSphere .

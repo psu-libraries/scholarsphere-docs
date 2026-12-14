@@ -8,6 +8,9 @@ The template below can be copy-pasted (or downloaded) into a text file, adapted 
 
 Text that appears in comment tags (`<!-- like this --->`) is meant as guidance and should *be removed* in the final version. It is best to use a plain text editor such as TextEdit (Mac) or Notepad (Windows) to work with these templates.
 
+<!-- Markdown file could not be downloaded. This solution uses a README.txt file and renames it to README.md on download. -->
+[Download a template README.md file](../assets/README.txt){:download="README.md"}
+
 ```markdown
 *This readme file was generated on [YYYY-MM-DD] by [NAME]*
 
@@ -108,8 +111,5 @@ Methodological Information
 * People involved with sample collection, processing, analysis and/or submission: 
 
 ```
-
-<!-- Markdown file could not be downloaded. This solution uses a README.txt file and renames it to README.md on download. -->
-[Download a template README.md file](../assets/README.txt){:download="README.md"}
 
 This readme file template is adapted from Kozlowski, Wendy. (2025) Readme Template for Data. Cornell University eCommons Repository. [https://doi.org/10.7298/mhns-zm71.2](https://doi.org/10.7298/mhns-zm71.2). We also recommend Cornell’s resources on [writing READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/) and [writing READMEs for research code and software](https://data.research.cornell.edu/data-management/sharing/writing-readmes-for-research-code-software/).
