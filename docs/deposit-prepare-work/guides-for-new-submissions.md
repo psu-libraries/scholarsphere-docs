@@ -1,3 +1,0 @@
-# Guides for New Submissions
-
-

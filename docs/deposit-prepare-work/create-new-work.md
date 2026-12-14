@@ -12,7 +12,7 @@ ScholarSphere provides a submission form with sections for Work Type, Work Detai
 
 1. Enter a clear title and complete required work details, including a description and publication date where requested.
 
-1. Add contributors in the correct order. Search by name, Penn State email, or ORCID; create a new contributor entry if needed and check the display name.
+1. Add contributors in the correct order. Search by name, Penn State email, or ORCID iD; create a new contributor entry if needed and check the display name.
 
 1. Upload at least one file. Data and code deposits require a README according to the reviewed guide.
 
@@ -22,7 +22,7 @@ ScholarSphere provides a submission form with sections for Work Type, Work Detai
 
 ## Log In
 
-Before you can deposit your scholarly materials in ScholarSphere, you must log in to ScholarSphere with your Penn State Access account. Click the "login" link in the top-right corner of the [home page](https://scholarsphere.psu.edu/). When you are logged in, your name will appear in the top-right corner of the page.
+Before you can deposit your scholarly materials in ScholarSphere, you must log in to ScholarSphere with your Penn State Access account. Click the "login" link in the top-right corner of the [home page](https://scholarsphere.psu.edu/). When you are logged in, your name will appear in the top-right corner of the page.
 
 ## Create New Work
 

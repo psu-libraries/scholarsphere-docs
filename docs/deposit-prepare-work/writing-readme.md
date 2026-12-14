@@ -1,12 +1,12 @@
 # Writing a README
 
-You can provide additional documentation to be viewed and downloaded alongside your files in ScholarSphere by including a readme file in your deposit. A readme file provides information about a dataset, file(s), or software and is intended to help ensure that the files can be correctly interpreted, by yourself at a later date or by others when sharing or publishing data, code, or software. Readme files are required for data and code deposits in ScholarSphere, and plain text (.txt) and markdown (.md) file types are preferred.
+You can provide additional documentation to be viewed and downloaded alongside your files in ScholarSphere by including a readme file in your deposit. A readme file provides information about a dataset, file(s), or software and is intended to help ensure that the files can be correctly interpreted, either by yourself at a later date or by others when sharing or publishing data, code, or software. Readme files are required for data and code deposits in ScholarSphere, and plain text (.txt) and markdown (.md) file types are preferred.
 
 ## README Template
 
-The template below can be copy-pasted into a text file, adapted as needed, and saved as a text (.txt) or markdown (.md) file. We recommend naming your readme file following the convention “AUTHOR_DATASET_README.txt” or “AUTHOR_DATASET_README.md”. You can read more about markdown [here](https://www.markdownguide.org/getting-started/).
+The template below can be copy-pasted (or downloaded) into a text file, adapted as needed, and saved as a text (.txt) or markdown (.md) file. We recommend naming your readme file following the convention “AUTHOR_DATASET_README.txt” or “AUTHOR_DATASET_README.md”. You can read more about markdown [here](https://www.markdownguide.org/getting-started/).
 
-Text that appears in comment tags (`<!-- like this --->`) is meant as guidance and should *be removed* in the final version. It is best to use a plain text editor such as TextEdit (Mac) or Notepad (Windows) to work with these templates. 
+Text that appears in comment tags (`<!-- like this --->`) is meant as guidance and should *be removed* in the final version. It is best to use a plain text editor such as TextEdit (Mac) or Notepad (Windows) to work with these templates.
 
 ```markdown
 *This readme file was generated on [YYYY-MM-DD] by [NAME]*
@@ -112,4 +112,4 @@ Methodological Information
 <!-- Markdown file could not be downloaded. This solution uses a README.txt file and renames it to README.md on download. -->
 [Download a template README.md file](../assets/README.txt){:download="README.md"}
 
-This readme file template is adapted from Kozlowski, Wendy. (2025) Readme Template for Data. Cornell University eCommons Repository. [https://doi.org/10.7298/mhns-zm71.2](https://doi.org/10.7298/mhns-zm71.2). We recommend Cornell’s resources on [writing READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/) and [writing READMEs for research code and software](https://data.research.cornell.edu/data-management/sharing/writing-readmes-for-research-code-software/).
+This readme file template is adapted from Kozlowski, Wendy. (2025) Readme Template for Data. Cornell University eCommons Repository. [https://doi.org/10.7298/mhns-zm71.2](https://doi.org/10.7298/mhns-zm71.2). We also recommend Cornell’s resources on [writing READMEs for research data](https://data.research.cornell.edu/data-management/sharing/readme/) and [writing READMEs for research code and software](https://data.research.cornell.edu/data-management/sharing/writing-readmes-for-research-code-software/).

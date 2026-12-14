@@ -10,7 +10,7 @@ In the United States, copyright protects only “original works of authorship fi
 
 ### Is the Work Covered Under an Agreement with a Publisher?
 
-If the work is covered under a publishing agreement, then the agreement may limit your licensing options or prohibit sharing on ScholarSphere altogether. This is a particularly important concern for open access versions of journal articles. For more on checking the terms of your publisher’s agreement, see [this FAQ](https://psu.libanswers.com/faq/279046).
+If the work is covered under a publishing agreement, then the agreement may limit your licensing options or prohibit sharing on ScholarSphere altogether. This is a particularly important concern for open access versions of journal articles. For more on checking the terms of your publisher’s agreement, see [this FAQ](https://psu.libanswers.com/faq/279046).
 
 ### Is this a Creative Work or Document (Not Software Source Code)?
 
@@ -20,11 +20,11 @@ If the work is under copyright and it is a creative work (other than software so
 
 When considering licensing options for datasets, it’s important to understand whether the dataset is copyrightable. Creative Commons licenses should not be applied to uncopyrightable material. Many datasets are uncopyrightable because they lack the creativity required by U.S. copyright law. A dataset can be copyrightable if its individual elements are copyrightable (this is the case with sets of photographs) or if the data is arranged creatively (conventional arrangements such as numeric or alphabetical order do not count). For more information, see the [University of Michigan Library guide on Copyrightability](https://guides.lib.umich.edu/copyrightbasics/copyrightability).
 
-Although your data may not be copyrightable in the United States, leaving the work unlicensed may lead to uncertainty for future users, particularly those in other national jurisdictions. For this reason, we recommend the [CC0 1.0 Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/) (technically not a license) in cases where data authors wish to make their datasets accessible and reusable to the greatest extent possible. 
+Although your data may not be copyrightable in the United States, leaving the work unlicensed may lead to uncertainty for future users, particularly those in other national jurisdictions. For this reason, we recommend the [CC0 1.0 Public Domain Dedication](https://creativecommons.org/publicdomain/zero/1.0/) (technically not a license) in cases where data authors wish to make their datasets accessible and reusable to the greatest extent possible.
 
 ### Does the Work Consist of Software Source Code?
 
-ScholarSphere’s licensing options include several popular open source licenses, such as the MIT License, BSD-3, and the GPLv3. [The Open Source Initiative](https://opensource.org/) provides helpful resources for selecting an appropriate open source license.
+ScholarSphere’s licensing options include several popular open source licenses, such as the MIT License, BSD-3, and the GPLv3. [The Open Source Initiative](https://opensource.org/) provides helpful resources for selecting an appropriate open source license.
 
 ### Uploads without a License (In Copyright)
 
@@ -34,7 +34,7 @@ If the work is under copyright, and you prefer or are required to share it witho
 
 ### Creative Commons License
 
-These licenses are suitable for creative works under copyright that are not software source code. For additional information, see the Creative Commons website. 
+These licenses are suitable for creative works under copyright that are not software source code. For additional information, see the Creative Commons website.
 
 - [CC BY 4.0 (Attribution)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -52,7 +52,7 @@ These licenses are suitable for creative works under copyright that are not soft
 
 ### Open Source Software Licenses
 
-These licenses should only be applied to work consisting of software source code. For more on open source software licenses, see the Open Source Initiative. 
+These licenses should only be applied to work consisting of software source code. For more on open source software licenses, see the Open Source Initiative.
 
 - [MIT License](https://opensource.org/license/MIT)
 
@@ -64,10 +64,10 @@ These licenses should only be applied to work consisting of software source code
 
 ### Non-Licenses
 
-These options describe the copyright status of the work. They are not licenses as they do not grant additional permissions beyond those provided by US Copyright. 
+These options describe the copyright status of the work. They are not licenses as they do not grant additional permissions beyond those provided by US Copyright.
 
-- [In Copyright (“Rights Reserved”)](https://rightsstatements.org/page/InC/1.0/) - This option indicates that that work is covered under US Copyright. It provides no additional rights beyond those provided by US Copyright. 
+- [In Copyright (“Rights Reserved”)](https://rightsstatements.org/page/InC/1.0/) - This option indicates that that work is covered under US Copyright. It provides no additional rights beyond those provided by US Copyright.
 
-- [No Copyright](https://rightsstatements.org/page/NoC-US/1.0/?language=en) - This option indicates that the work is not covered under US Copyright. 
+- [No Copyright](https://rightsstatements.org/page/NoC-US/1.0/?language=en) - This option indicates that the work is not covered under US Copyright.
 
-For additional guidance on choosing a license, you may contact Penn State’s Office of Scholarly Communications and Copyright.  
+For additional guidance on choosing a license, you may contact [Penn State’s Office of Scholarly Communications and Copyright](https://libraries.psu.edu/about/departments/copyright/contact-scholarly-communications-and-copyright).

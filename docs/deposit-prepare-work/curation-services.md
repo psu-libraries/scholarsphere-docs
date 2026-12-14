@@ -4,7 +4,7 @@ Every deposit to ScholarSphere is reviewed by a curator to ensure that works are
 
 The time it takes to curate your deposit depends on the current volume of submissions, as well as the size and complexity of your work. If you have an urgent need to have your work reviewed, please let us know, and we will do our best to accommodate your request.
 
-In some cases, we may work with the [Data Curation Network](https://datacuration.network/) to curate your deposit to provide greater domain or format expertise. ScholarSphere curators may contact you to suggest changes or request additional information as a result of these reviews.
+In some cases, we may work with the [Data Curation Network](https://datacuration.network/) to curate your deposit to provide greater domain or format expertise. ScholarSphere curators may contact you to suggest changes or request additional information as a result of these reviews.
 
 If you are depositing data or code, you also have the option to request curation while the deposit is still in draft form so that you can make any recommended changes prior to publication in ScholarSphere.
 
@@ -22,8 +22,8 @@ When we curate human subjects data, we are looking for several details:
 
 - **Direct identifiers**: We will check that data and associated files contain no direct identifiers (e.g., names, birthdays, IP addresses) 
 
-- **Indirect identifiers and re-identification risk**: Check for number of indirect identifiers such as age, sex, race, ethnicity, height, weight, etc. A greater number of indirect identifiers increases risk of deductive disclosure or re-identification. We will also check the combination of indirect identifiers to ensure there are not small groups that have a greater risk of re-identification. We may recommend generalizing or combining groups or levels to reduce this risk in the shared data. 
+- **Indirect identifiers and re-identification risk**: Check for number of indirect identifiers such as age, sex, race, ethnicity, height, weight, etc. A greater number of indirect identifiers increases risk of deductive disclosure or re-identification. We will also check the combination of indirect identifiers to ensure there are not small groups that have a greater risk of re-identification. We may recommend generalizing or combining groups or levels to reduce this risk in the shared data.
 
-- **Sensitive information and participant context**: We will consider whether the context of the population studied or type of information collected creates additional privacy or safety risks, even after de-identification. For example, re-identification may pose greater risks where participants belong to a small or marginalized group, or where disclosure could lead to stigma, discrimination, or other harm. 
+- **Sensitive information and participant context**: We will consider whether the context of the population studied or type of information collected creates additional privacy or safety risks, even after de-identification. For example, re-identification may pose greater risks where participants belong to a small or marginalized group, or where disclosure could lead to stigma, discrimination, or other harm.
 
-If we determine that ScholarSphere is not suitable for your particular dataset, we will provide individualized recommendations for alternative repositories. If you have questions, we encourage [requests for consultation](https://bookings.cloud.microsoft/book/ResearchDataStewardshipServices@PennStateOffice365.onmicrosoft.com/?ismsaljsauthenabled) prior to deposit or during the curation process.  
+If we determine that ScholarSphere is not suitable for your particular dataset, we will provide individualized recommendations for alternative repositories. If you have questions, we encourage [requests for consultation](https://bookings.cloud.microsoft/book/ResearchDataStewardshipServices@PennStateOffice365.onmicrosoft.com/?ismsaljsauthenabled) prior to deposit or during the curation process.
