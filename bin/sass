@@ -1,0 +1,4 @@
+#!/bin/bash
+
+mkdir theme_overrides/css
+sass --watch styles.scss:theme_overrides/css/theme_extra.css
