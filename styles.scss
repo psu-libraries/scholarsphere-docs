@@ -52,6 +52,23 @@ body {
               text-decoration: none;
             }
           }
+
+          .wy-form {
+            display: flex;
+            flex-direction: row;
+            
+            input {
+              border-radius: 50px;
+              
+              &:is(:first-child) {
+                margin-right: 0.5rem;
+              }
+
+              &[type=submit] {
+                padding: 0 0.5rem; 
+              }
+            }
+          }
         }
 
         .wy-menu-vertical {
