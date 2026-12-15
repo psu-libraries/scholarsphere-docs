@@ -190,6 +190,10 @@ body {
       p {
         &.caption {
           font-family: $header-font-family;
+
+          .caption-text {
+            text-transform: capitalize;
+          }
         }
       }
     }
