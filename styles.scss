@@ -57,6 +57,12 @@ body {
         .wy-menu-vertical {
           padding-bottom: 72px; // This is essential to ensure the scrolling nav menu does not hide any content below the viewport
 
+          p {
+            &.caption {
+              text-transform: none;
+            }
+          }
+
           .toctree-l1 {
             &.current {
               $dropdown-url-color: #404040;
@@ -196,10 +202,6 @@ body {
       p {
         &.caption {
           font-family: $header-font-family;
-
-          .caption-text {
-            text-transform: capitalize;
-          }
         }
       }
     }
