@@ -51,7 +51,7 @@ The contributors section is for adding authorship or "creator" information for t
 
 If the author does not appear in the search results, select the last option in the dropdown list ("Choose this option to create your own") to add a new entry to the list of creators. Creators entered this way are marked as "unidentified" because they are not linked to a specific PSU account or ORCID iD.
 
-![Search Example](../images/contrib1.png)
+![Add another creator dialog with a search bar, list, and 'Save and Continue' button.](../images/contrib1.png)
 
 You can change the order of creators in the list using the up and down arrows or remove creators using the red "x". The **Display Name** field is used to set how the name appears on the work's display page.
 
