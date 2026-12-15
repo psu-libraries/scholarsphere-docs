@@ -60,6 +60,8 @@ body {
           p {
             &.caption {
               text-transform: none;
+              text-wrap: stable;
+              height: auto;
             }
           }
 
