@@ -23,6 +23,10 @@ $header-font-family: "Roboto Slab", "Rockwell", serif;
 body {
   color: $gray-800;
   font-family: "Open Sans", "Helvetica Neue", Arial, sans-serif;
+
+  &.wy-body-for-nav {
+    background-color: white;
+  }
   
   h1, h2, h3, h4, h5, h6 {
     font-family: $header-font-family;
@@ -51,6 +55,8 @@ body {
         }
 
         .wy-menu-vertical {
+          padding-bottom: 72px; // This is essential to ensure the scrolling nav menu does not hide any content below the viewport
+
           .toctree-l1 {
             &.current {
               $dropdown-url-color: #404040;
@@ -200,6 +206,12 @@ body {
 
     code {
       @include fix-code-preview-spacing();
+    }
+
+    li {
+      &:not(:last-child) {
+        margin-bottom: 0.5rem;
+      }
     }
   }
 }
