@@ -111,6 +111,10 @@ body {
         background-color: white;
         margin-top: $topbar-height;
 
+        .wy-breadcrumbs {
+          height: 1rem;
+        }
+
         a {
           font-weight: 600;
           color: $url-blue;
