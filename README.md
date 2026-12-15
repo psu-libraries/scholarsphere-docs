@@ -46,13 +46,20 @@ https://www.mkdocs.org/
 
 ### Live Server
 
+>[!important]
+If you are running this project locally for the first time OR after changes have been made to `styles.scss`, you should run `bin/sass` to ensure your local environment looks up-to-date.
+
 From within the Python Virtual Environment:
 
 ```bash
-bin/serve
+mkdocs serve
 ```
 
-This will set SASS to watch for changes, and will start the mkdocs live server.
+If you need to also live reload stylesheet changes, then run the following:
+
+```bash
+bin/sass
+```
 
 ### Build
 

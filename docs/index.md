@@ -1,8 +1,7 @@
+# ScholarSphere Help
 
-## About ScholarSphere
+ScholarSphere is Penn State’s institutional repository for sharing and preserving scholarly works and research outputs. This help site provides guidance for using ScholarSphere, including depositing works, managing access, and finding content.
 
-ScholarSphere is an institutional repository managed by Penn State University Libraries. Anyone with a Penn State Access ID can deposit materials relating to the University’s teaching, learning, and research mission to ScholarSphere. All types of scholarly materials, including publications, instructional materials, creative works, and research data are accepted.
+Use the topics in this documentation to get started or find help with a specific task. For information about the repository’s purpose, policies, and services, visit [About ScholarSphere](about/about-scholarsphere.md).
 
-ScholarSphere supports Penn State’s commitment to open access and open science. Researchers at Penn State can use ScholarSphere to satisfy open access and data availability requirements (e.g., F.A.I.R) from funding agencies and publishers.
-
-Penn State's open access policy (AC02: Open Access to Scholarly Articles) requires that university researchers provide the post-print version of their published scholarly articles to the University Libraries to be made available to the public (unless the authors have obtained a waiver). Depositing in ScholarSphere satisfies this requirement. 
+Looking for the repository itself? Visit [ScholarSphere](https://scholarsphere.psu.edu/).
