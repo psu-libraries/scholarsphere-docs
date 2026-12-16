@@ -254,5 +254,19 @@ body {
         margin-bottom: 0.5rem;
       }
     }
+
+    .search-html {
+      .content-search {
+        input {
+          &[type=submit] {
+            border-radius: 0;
+          }
+        }
+      }
+  
+      h2 {
+        margin: 20px 0 24px 0;
+      }
+    }
   }
 }
