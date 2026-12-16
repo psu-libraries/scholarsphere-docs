@@ -132,6 +132,14 @@ body {
           height: 2rem;
         }
 
+        .admonition {
+          &.note {
+            .admonition-title {
+              background-color: #0070ba;
+            }
+          }
+        }
+
         a {
           font-weight: 600;
           color: $url-blue;

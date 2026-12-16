@@ -38,7 +38,7 @@ Optional but preferred fields are:
 
 ## Section 3: Contributors
 
-The contributors section is for adding authorship or "creator" information for the work. Include everyone who should receive credit, in the intended order. A creator is a person or organization credited with creating the work Use the **Add another creator** field to search for collaborators using their name, PSU email, or [ORCID iD](https://orcid.org/).
+The contributors section is for adding authorship or "creator" information for the work. Include everyone who should receive credit, in the intended order. A creator is a person or organization credited with creating the work Use the **Add another creator** field to search for collaborators using their name, PSU email, or ORCID iD.
 
 <div class="admonition note">
   <p class="admonition-title">
