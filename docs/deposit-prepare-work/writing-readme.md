@@ -4,7 +4,7 @@ You can provide additional documentation to be viewed and downloaded alongside y
 
 ## README Template
 
-The template below can be copy-pasted (or downloaded) into a text file, adapted as needed, and saved as a text (.txt) or markdown (.md) file. We recommend naming your readme file following the convention “AUTHOR_DATASET_README.txt” or “AUTHOR_DATASET_README.md”. You can read more about markdown [here](https://www.markdownguide.org/getting-started/).
+The template below can be copy-pasted (or downloaded) into a text file, adapted as needed, and saved as a text (.txt) or markdown (.md) file. We recommend naming your readme file following the convention “AUTHOR_DATASET_README.txt” or “AUTHOR_DATASET_README.md”. [Learn more about markdown](https://www.markdownguide.org/getting-started/).
 
 Text that appears in comment tags (`<!-- like this --->`) is meant as guidance and should *be removed* in the final version. It is best to use a plain text editor such as TextEdit (Mac) or Notepad (Windows) to work with these templates.
 
