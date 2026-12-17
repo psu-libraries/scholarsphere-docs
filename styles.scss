@@ -52,10 +52,35 @@ body {
               text-decoration: none;
             }
           }
+
+          .wy-form {
+            display: flex;
+            flex-direction: row;
+            
+            input {
+              border-radius: 50px;
+              
+              &:is(:first-child) {
+                margin-right: 0.5rem;
+              }
+
+              &[type=submit] {
+                padding: 0 0.5rem; 
+              }
+            }
+          }
         }
 
         .wy-menu-vertical {
           padding-bottom: 72px; // This is essential to ensure the scrolling nav menu does not hide any content below the viewport
+
+          p {
+            &.caption {
+              text-transform: none;
+              text-wrap: stable;
+              height: auto;
+            }
+          }
 
           .toctree-l1 {
             &.current {
@@ -103,6 +128,18 @@ body {
         background-color: white;
         margin-top: $topbar-height;
 
+        .wy-breadcrumbs {
+          height: 2rem;
+        }
+
+        .admonition {
+          &.note {
+            .admonition-title {
+              background-color: #0070ba;
+            }
+          }
+        }
+
         a {
           font-weight: 600;
           color: $url-blue;
@@ -116,6 +153,10 @@ body {
             text-decoration: underline;
           }
         } 
+
+        footer {
+          color: $gray-800;
+        }
       }
 
       @media (max-width: 768px) {
@@ -211,6 +252,20 @@ body {
     li {
       &:not(:last-child) {
         margin-bottom: 0.5rem;
+      }
+    }
+
+    .search-html {
+      .content-search {
+        input {
+          &[type=submit] {
+            border-radius: 0;
+          }
+        }
+      }
+  
+      h2 {
+        margin: 20px 0 24px 0;
       }
     }
   }
