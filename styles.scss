@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Roboto+Slab&display=swap');
 
-$url-blue: #095498;
-$mid-blue: #1e407c;
-$dark-blue: #001e44;
+$pa-link: #005fa9;
+$beaver-blue: #1e407c;
+$nittany-navy: #001e44;
 $gray-300: #dbdbdb;
 $gray-800: #4e4e4e;
 $gray-85: #d9d9d9;
@@ -43,7 +43,7 @@ body {
 
       .wy-side-scroll {
         .wy-side-nav-search {
-          background-color: $mid-blue;
+          background-color: $beaver-blue;
 
           a {
             color: white;
@@ -103,7 +103,7 @@ body {
               }
   
               &:active {
-                background-color: $url-blue;
+                background-color: $pa-link;
               }
             }
           }
@@ -117,7 +117,7 @@ body {
 
       .wy-nav-top {
         margin-top: $topbar-height;
-        background-color: $mid-blue;
+        background-color: $beaver-blue;
 
         a {
           color: white;
@@ -142,14 +142,14 @@ body {
 
         a {
           font-weight: 600;
-          color: $url-blue;
+          color: $pa-link;
 
           &:visited {
-            color: $url-blue;
+            color: $pa-link;
           }
 
           &:hover, &:focus {
-            color: $mid-blue;
+            color: $pa-link;
             text-decoration: underline;
           }
         } 
@@ -176,7 +176,7 @@ body {
     position: fixed;
     z-index: 999;
     width: 100%;
-    background-color: $dark-blue;
+    background-color: $nittany-navy;
 
     .navbar-item {
       $border-style: white 0.5px solid;
